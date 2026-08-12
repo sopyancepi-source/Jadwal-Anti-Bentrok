@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Pelajaran Anti Bentrok (Kelas 7, 8, 9)",
+  "description": "Aplikasi pembuat dan penyusun jadwal mata pelajaran sekolah otomatis & manual anti-bentrok untuk Kelas 7, 8, dan 9 SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
